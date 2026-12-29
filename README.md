@@ -1,68 +1,30 @@
-# <div align="center">hi 👋 I'm Arko, a full-time Flutter developer </div>  
-  
+# Hi, I'm Arko 👋
 
-- 🔭 I’m currently working on Eitook  
-    
+### Software Engineer & Technology Leader
 
-- ❓ Ask me about anything related to Flutter   
-  
+I build software systems, design architectures, and lead engineering teams to turn complex ideas into scalable products.
 
-- ⚡ Fun fact: I use tabs over spaces  
-  
+With 12+ years of experience across software development, system architecture, product management, and technical leadership, I've worked with different teams and organizations to build and deliver technology products.
 
-<br/>  
+Currently, **CTO at Pol CRM**.
 
-<div align="center">
-<a href="https://github.com/codingwitharko" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://linkedin.com/in/aref-khodabande" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>
-<a href="https://instagram.com/codingwitharko" target="_blank">
-<img src=https://img.shields.io/badge/instagram-%23000000.svg?&style=for-the-badge&logo=instagram&logoColor=white alt=instagram style="margin-bottom: 5px;" />
-</a>  
-  <a href="https://twitter.com/codingwitharko" target="_blank">
-<img src=https://img.shields.io/badge/twitter-%231E77B5.svg?&style=for-the-badge&logo=twitter&logoColor=white alt=twitter style="margin-bottom: 5px;" />
-</a>
-  <a href="https://twitter.com/codingwitharko" target="_blank">
-</a>  
-</div>  
-  
+### Core Expertise
 
-<br/>  
+- System Architecture & Software Design
+- Software Engineering & Development
+- Technical Leadership & Team Management
+- Product Strategy & Engineering
+- Infrastructure & DevOps
+- Database Design & System Integration
 
+### Technologies & Tools
 
-## My Skill Set  
-<table><tr><td valign="top" width="33%">
+`Dart` · `Flutter` · `Java` · `C#` · `C/C++` · `Python` · `SQL Server` · `MySQL` · `React` · `Next.js` · `Figma` · `Git`
 
-<div align="center">  
-<a href="https://dart.dev/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/dartlang-icon.svg" alt="Dart" height="50" /></a>  
-<a href="https://flutter.dev/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/flutterio-icon.svg" alt="Flutter" height="50" /></a>  
-<a href="https://www.android.com/intl/en_in/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/android-original-wordmark.svg" alt="Android" height="50" /></a>  
-<a href="https://kotlinlang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/kotlinlang-icon.svg" alt="Kotlin" height="50" /></a>  
-<a href="https://firebase.google.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/firebase.png" alt="Firebase" height="50" /></a>  
-</div>
+### Connect
 
-</td><td valign="top" width="33%">
+[LinkedIn](https://www.linkedin.com/in/aref-khodabande/) · [Telegram](https://t.me/arefkhodabande) · [Instagram](https://www.instagram.com/arefkhodabande/) · [Email](mailto:aref.kh2020@gmail.com)
 
-<div align="center">  
-<a href="https://www.figma.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/figma-icon.svg" alt="Figma" height="50" /></a>  
-<a href="https://www.adobe.com/in/products/xd.html" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/adobexd.png" alt="Adobe XD" height="50" /></a>  
-</div>
+---
 
-</td><td valign="top" width="33%">
-
-<div align="center">  
-<a href="https://www.apachefriends.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/xampp.png" alt="XAMPP" height="50" /></a>  
-<a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" /></a>  
-<a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>  
-<a href="https://getbootstrap.com/docs/3.4/javascript/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" alt="Bootstrap" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-</div>
-
-</td></tr></table>  
-
-<br/>  
-
-
+<p align="center"><strong>ARKO</strong> · Engineering Beyond Code.</p>
